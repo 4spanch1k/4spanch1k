@@ -1,7 +1,16 @@
-<h1 align="center">4spanch1k</h1>
+<div align="center">
+  <pre>
+ █████╗ ███████╗██████╗  █████╗ ███╗   ██╗
+██╔══██╗██╔════╝██╔══██╗██╔══██╗████╗  ██║
+███████║███████╗██████╔╝███████║██╔██╗ ██║
+██╔══██║╚════██║██╔═══╝ ██╔══██║██║╚██╗██║
+██║  ██║███████║██║     ██║  ██║██║ ╚████║
+╚═╝  ╚═╝╚══════╝╚═╝     ╚═╝  ╚═╝╚═╝  ╚═══╝
+  </pre>
+</div>
 
 <p align="center">
-  <strong>Aspandiyar</strong> — 17 y/o developer from Kazakhstan
+  <strong>Developer · 17 · Kazakhstan</strong>
 </p>
 
 <p align="center">
@@ -9,6 +18,24 @@
 </p>
 
 <p align="center">
+  <a href="https://instagram.com/your_instagram_username">
+    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## About
+
+My name is **Aspandiyar**. I am a 17-year-old developer from Kazakhstan focused on building real products and getting better through real work, not just theory.
+
+I am especially interested in backend development, product building, and the AI direction. Right now I am focused on shipping projects, improving engineering quality, and growing into a stronger developer step by step.
+
+---
+
+## Tech Stack
+
+<p>
   <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Go-111111?style=for-the-badge&logo=go&logoColor=white" />
   <img src="https://img.shields.io/badge/Vue%203-111111?style=for-the-badge&logo=vuedotjs&logoColor=white" />
@@ -20,22 +47,6 @@
 
 ---
 
-## About Me
-
-My name is **Aspandiyar**. I am a 17-year-old developer from Kazakhstan focused on building real products and getting better through real work, not just theory.
-
-I am especially interested in backend development, product building, and the AI direction. Right now I am focused on shipping projects, improving code quality, and growing into a stronger engineer.
-
-## Tech Stack
-
-- Python
-- Go
-- Vue 3
-- PostgreSQL
-- Vite
-- Git
-- GitHub
-
 ## Current Focus
 
 - Building practical real-world projects
@@ -43,6 +54,8 @@ I am especially interested in backend development, product building, and the AI 
 - Writing cleaner and more structured code
 - Learning how to ship faster and better
 - Moving step by step toward ML and Deep Learning
+
+---
 
 ## Goals
 
