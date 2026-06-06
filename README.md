@@ -17,12 +17,6 @@
   Building real products, learning fast, and growing into a strong engineer.
 </p>
 
-<p align="center">
-  <a href="https://www.instagram.com/aaspandiyar/">
-    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
-
 ---
 
 ## About
