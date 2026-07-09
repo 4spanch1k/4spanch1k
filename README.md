@@ -1,60 +1,64 @@
-<div align="center">
-  <pre>
+```
  █████╗ ███████╗██████╗  █████╗ ███╗   ██╗
 ██╔══██╗██╔════╝██╔══██╗██╔══██╗████╗  ██║
 ███████║███████╗██████╔╝███████║██╔██╗ ██║
 ██╔══██║╚════██║██╔═══╝ ██╔══██║██║╚██╗██║
 ██║  ██║███████║██║     ██║  ██║██║ ╚████║
 ╚═╝  ╚═╝╚══════╝╚═╝     ╚═╝  ╚═╝╚═╝  ╚═══╝
-  </pre>
-</div>
+```
 
-<p align="center">
-  <strong>Developer · 17 · Kazakhstan</strong>
-</p>
+**Founder-engineer · 17 · Kazakhstan**
 
-<p align="center">
-  Building real products, learning fast, and growing into a strong engineer.
-</p>
+Building real products for real businesses, shipping fast, and growing into a strong engineer.
 
----
+<br/>
 
-## About
+![banner](./banner.svg)
 
-My name is **Aspandiyar**. I am a 17-year-old developer from Kazakhstan focused on building real products and getting better through real work, not just theory.
+<br/>
 
-I am especially interested in backend development, product building, and the AI direction. Right now I am focused on shipping projects, improving engineering quality, and growing into a stronger developer step by step.
+Founder-engineer running **Mononyx**, a small studio building websites, apps, and AI automation for Kazakhstani businesses. Always pulled toward the intersection of product, backend, and AI.
 
----
+## 🚀 Highlights 🚀
 
-## Tech Stack
+- 🏢 Co-founder of **Mononyx** — landing pages, multi-page sites, mobile apps, and WhatsApp/AI automation for local SMBs.
+- 🎓 Building **Ozat**, an AI-powered educational platform for schools (FastAPI + Supabase backend, Next.js frontend).
+- 🎟️ Building **KidsPass**, a white-label SaaS for children's entertainment centers with per-tenant Kaspi Pay integration.
+- 📱 Shipped **Star Kids**, a Flutter + FastAPI + Vue 3 + PostgreSQL app for a children's entertainment center — now the base infrastructure for KidsPass.
+- 🤖 Prototyping an AI Telegram agent for contact prioritization, built on Telethon/Pyrogram and a Postgres knowledge graph.
 
-<p>
-  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-111111?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vue%203-111111?style=for-the-badge&logo=vuedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vite-111111?style=for-the-badge&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+## 🛠️ Tech Stack
 
----
+| Backend | Frontend & Mobile | Data & Infra | Tools |
+|---|---|---|---|
+| FastAPI | Next.js | PostgreSQL | Git & GitHub |
+| Python | Vue 3 | Supabase | Vite |
+| Go | Flutter | Docker | VS Code |
+| Node.js | TailwindCSS | n8n / Make | Postman |
 
-## Current Focus
+## 🔭 Current Focus
 
-- Building practical real-world projects
-- Improving backend architecture
-- Writing cleaner and more structured code
-- Learning how to ship faster and better
+- Growing Mononyx's client base through cold outreach and referrals
+- Shipping Ozat's MVP for pilot schools
+- Finalizing KidsPass pricing and Kaspi Merchant API integration
+- Improving backend architecture and system design skills
 - Moving step by step toward ML and Deep Learning
 
----
+## 🎯 Goals
 
-## Goals
-
-- Build production-ready products
-- Become strong in backend engineering
-- Learn system design and clean architecture
+- Build production-ready products people actually pay for
+- Become strong in backend engineering and system design
+- Scale Mononyx into a real, sustainable studio
 - Go deeper into AI, ML, and Deep Learning
-- Keep growing through consistent practice
+- Keep growing through consistent, real-world practice
+
+<br/>
+
+<div>
+  <a href="https://github.com/4spanch1k?tab=repositories">
+    <img src="https://github-readme-stats.vercel.app/api?username=4spanch1k&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF8C42&icon_color=A970FF&text_color=C9D1D9" alt="GitHub stats" height="165"/>
+  </a>
+  <a href="https://github.com/4spanch1k?tab=repositories">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=4spanch1k&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF8C42&text_color=C9D1D9" alt="Top languages" height="165"/>
+  </a>
+</div>
