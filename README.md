@@ -13,7 +13,7 @@ Building real products for real businesses, shipping fast, and growing into a st
 
 <br/>
 
-![banner](./banner.png)
+![banner](https://raw.githubusercontent.com/4spanch1k/4spanch1k/main/banner.png)
 
 <br/>
 
