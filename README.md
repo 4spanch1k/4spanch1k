@@ -1,47 +1,51 @@
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=34&pause=1000&color=7AA2F7&center=true&vCenter=true&width=760&height=90&lines=Hi+%2C+I'm+Aspandiyar;Founder+%40+Mononyx;Flutter+%2B+FastAPI+%2B+Next.js;Building+AI+automation+for+SMBs" alt="Typing SVG" />
+</h1>
 
-***Aspandiyar***
-**Founder-engineer · 17 · Kazakhstan**
+<p align="center">
+  I build web &amp; mobile products and AI automation (WhatsApp/Telegram bots) for local businesses through <b>Mononyx</b>.
+</p>
 
-Building real products for real businesses, shipping fast, and growing into a strong engineer.
+<p align="center">
+  <a href="https://github.com/4spanch1k"><img src="https://komarev.com/ghpvc/?username=4spanch1k&style=flat-square&color=7AA2F7" alt="Profile views"/></a>
+  <a href="https://github.com/4spanch1k?tab=followers"><img src="https://img.shields.io/github/followers/4spanch1k?label=Followers&style=flat-square&color=7AA2F7" alt="GitHub followers"/></a>
+</p>
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,fastapi,py,nextjs,ts,js,supabase,postgres,cloudflare,react,tailwind,git,github,figma&theme=dark" alt="Tech Stack" />
+</p>
+
+## Featured Projects
+
+- **[Mononyx](https://mononyxx.com)** — web/app studio for local SMBs: websites, mobile apps, AI automation (WhatsApp/Telegram bots).
+  **Focus:** Next.js, Flutter, FastAPI, Supabase, Cloudflare Workers.
+
+- **KidsPass** — white-label SaaS for children's entertainment centers, built on Flutter/FastAPI infrastructure.
+  **Focus:** Flutter, FastAPI, subscription SaaS, multi-tenant architecture.
+
+- **Ozat** — AI education platform for schools with role-based access and a knowledge gap engine.
+  **Focus:** FastAPI, SQLAlchemy, Supabase PostgreSQL, EdTech, AI.
+
+## GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=4spanch1k&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=4spanch1k&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=4spanch1k&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+## Contact
+
+<p align="center">
+  <a href="https://github.com/4spanch1k"><img src="https://img.shields.io/badge/GitHub-4spanch1k-181717?style=flat-square&logo=github" alt="GitHub"/></a>
+  <a href="https://mononyxx.com"><img src="https://img.shields.io/badge/Website-mononyxx.com-7AA2F7?style=flat-square&logo=vercel" alt="Website"/></a>
+</p>
 
 <br/>
 
 ![banner](https://raw.githubusercontent.com/4spanch1k/4spanch1k/main/banner.png)
-
-<br/>
-
-Founder-engineer running **Mononyx**, a small studio building websites, apps, and AI automation for Kazakhstani businesses. Always pulled toward the intersection of product, backend, and AI.
-
-## 🚀 Highlights 🚀
-
-- 🏢 Co-founder of **Mononyx** — landing pages, multi-page sites, mobile apps, and WhatsApp/AI automation for local SMBs.
-- 🎓 Building **Ozat**, an AI-powered educational platform for schools (FastAPI + Supabase backend, Next.js frontend).
-- 🎟️ Building **KidsPass**, a white-label SaaS for children's entertainment centers with per-tenant Kaspi Pay integration.
-- 📱 Shipped **Star Kids**, a Flutter + FastAPI + Vue 3 + PostgreSQL app for a children's entertainment center — now the base infrastructure for KidsPass.
-- 🤖 Prototyping an AI Telegram agent for contact prioritization, built on Telethon/Pyrogram and a Postgres knowledge graph.
-
-## 🛠️ Tech Stack
-
-| Backend | Frontend & Mobile | Data & Infra | Tools |
-|---|---|---|---|
-| FastAPI | Next.js | PostgreSQL | Git & GitHub |
-| Python | Vue 3 | Supabase | Vite |
-| Go | Flutter | Docker | VS Code |
-| Node.js | TailwindCSS | n8n / Make | Postman |
-
-## 🔭 Current Focus
-
-- Growing Mononyx's client base through cold outreach and referrals
-- Shipping Ozat's MVP for pilot schools
-- Finalizing KidsPass pricing and Kaspi Merchant API integration
-- Improving backend architecture and system design skills
-- Moving step by step toward ML and Deep Learning
-
-## 🎯 Goals
-
-- Build production-ready products people actually pay for
-- Become strong in backend engineering and system design
-- Scale Mononyx into a real, sustainable studio
-- Go deeper into AI, ML, and Deep Learning
-- Keep growing through consistent, real-world practice
-
