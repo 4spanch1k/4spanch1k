@@ -22,28 +22,15 @@
 - **[Mononyx](https://mononyxx.com)** — web/app studio for local SMBs: websites, mobile apps, AI automation (WhatsApp/Telegram bots). Founded and run end-to-end: sales, delivery, and product.
   **Stack:** Next.js, Flutter, FastAPI, Supabase, Cloudflare Workers.
 
-- **KidsPass** — white-label SaaS for children's entertainment centers, built on Flutter/FastAPI infrastructure.
-  **Model:** subscription SaaS, multi-tenant, recurring revenue.
-
-- **Ozat** — AI education platform for schools with role-based access and a knowledge gap engine.
-  **Focus:** EdTech, AI-driven learning, госзакуп market.
-
-## GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=4spanch1k&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=4spanch1k&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=4spanch1k&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+- **[Tredo](https://tredo-ten.vercel.app)** — product built and shipped end-to-end.
 
 ## Contact
 
 <p align="center">
   <a href="https://github.com/4spanch1k"><img src="https://img.shields.io/badge/GitHub-4spanch1k-181717?style=flat-square&logo=github" alt="GitHub"/></a>
   <a href="https://mononyxx.com"><img src="https://img.shields.io/badge/Website-mononyxx.com-7AA2F7?style=flat-square&logo=vercel" alt="Website"/></a>
+  <a href="mailto:beskaspandiyar@proton.me"><img src="https://img.shields.io/badge/Email-beskaspandiyar%40proton.me-7AA2F7?style=flat-square&logo=protonmail&logoColor=white" alt="Email"/></a>
+  <a href="https://t.me/sowaguro"><img src="https://img.shields.io/badge/Telegram-%40sowaguro-7AA2F7?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/></a>
 </p>
 
 <br/>
