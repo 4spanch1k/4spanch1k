@@ -1,9 +1,9 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=34&pause=1000&color=7AA2F7&center=true&vCenter=true&width=760&height=90&lines=Hi+%2C+I'm+Aspandiyar;Founder+%40+Mononyx;Flutter+%2B+FastAPI+%2B+Next.js;Building+AI+automation+for+SMBs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=34&pause=1000&color=7AA2F7&center=true&vCenter=true&width=760&height=90&lines=Hi+%2C+I'm+Aspandiyar;Founder+%26+Entrepreneur;Building+Mononyx;Turning+ideas+into+revenue" alt="Typing SVG" />
 </h1>
 
 <p align="center">
-  I build web &amp; mobile products and AI automation (WhatsApp/Telegram bots) for local businesses through <b>Mononyx</b>.
+  Founder of <b>Mononyx</b> — a web &amp; app studio building websites, mobile apps, and AI automation (WhatsApp/Telegram bots) for local businesses across Kazakhstan.
 </p>
 
 <p align="center">
@@ -17,16 +17,16 @@
   <img src="https://skillicons.dev/icons?i=flutter,dart,fastapi,py,nextjs,ts,js,supabase,postgres,cloudflare,react,tailwind,git,github,figma&theme=dark" alt="Tech Stack" />
 </p>
 
-## Featured Projects
+## Ventures
 
-- **[Mononyx](https://mononyxx.com)** — web/app studio for local SMBs: websites, mobile apps, AI automation (WhatsApp/Telegram bots).
-  **Focus:** Next.js, Flutter, FastAPI, Supabase, Cloudflare Workers.
+- **[Mononyx](https://mononyxx.com)** — web/app studio for local SMBs: websites, mobile apps, AI automation (WhatsApp/Telegram bots). Founded and run end-to-end: sales, delivery, and product.
+  **Stack:** Next.js, Flutter, FastAPI, Supabase, Cloudflare Workers.
 
 - **KidsPass** — white-label SaaS for children's entertainment centers, built on Flutter/FastAPI infrastructure.
-  **Focus:** Flutter, FastAPI, subscription SaaS, multi-tenant architecture.
+  **Model:** subscription SaaS, multi-tenant, recurring revenue.
 
 - **Ozat** — AI education platform for schools with role-based access and a knowledge gap engine.
-  **Focus:** FastAPI, SQLAlchemy, Supabase PostgreSQL, EdTech, AI.
+  **Focus:** EdTech, AI-driven learning, госзакуп market.
 
 ## GitHub Stats
 
