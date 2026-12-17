@@ -1,4 +1,11 @@
-# Aspandiyar
+<p align="center">
+  <img src="./assets/profile/portrait.svg" width="24%" alt="Monochrome illustrated avatar of a night explorer" />
+  <img src="./assets/profile/night-hero.svg" width="73%" alt="Aspandiyar, Almaty after hours; an animated night skyline" />
+</p>
+
+<p align="center">
+  <img src="./assets/profile/cat-at-computer.svg" width="320" alt="A pixel cat typing at its computer" />
+</p>
 
 I build mobile apps, web products, and automations in Almaty, Kazakhstan.
 
