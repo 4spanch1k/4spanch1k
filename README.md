@@ -1,20 +1,29 @@
-# Hi, I’m Aspandiyar
+# Aspandiyar
 
-I build mobile apps, web products, and automations. I run [Mononyx](https://mononyxx.com), a small studio that builds for local businesses in Kazakhstan.
+```text
+  +----------------------------------------+
+  |                                        |
+  |    /\    /\                            |
+  |   /  \  /  \    M O N O N Y X          |
+  |  /    \/    \                          |
+  |                                        |
+  |  > Mobile apps / web / automation      |
+  |  > Almaty, Kazakhstan                  |
+  |                                        |
+  +----------------------------------------+
+```
 
-## Selected work
+I run [Mononyx](https://mononyxx.com), a small studio building apps and automations for local businesses in Kazakhstan.
 
-| Project | What it does |
-| :--- | :--- |
-| [Deckinstinct](https://github.com/4spanch1k/deckinstinct) | An agent skill for designing illustrated presentations. It chooses a layout based on what each slide needs to communicate. |
-| [LeadHawk](https://github.com/4spanch1k/LeadHawk) | A Python tool that finds freelance leads in public Telegram channels, filters them, and delivers the matches to Telegram. |
-| [Tredo](https://tredo-ten.vercel.app) | A web product I built and shipped end to end. |
+## What I’m building
 
-## What I use
+- **[Deckinstinct](https://github.com/4spanch1k/deckinstinct)** · An agent skill for presentation design. It chooses the layout based on what the slide needs to communicate, rather than filling in a template.
+- **[LeadHawk](https://github.com/4spanch1k/LeadHawk)** · A Python tool that finds freelance leads in public Telegram channels, filters them, and sends the matches to Telegram.
 
-**Mobile:** Flutter, Dart  
-**Web:** Next.js, TypeScript  
-**Backend & automation:** Python, FastAPI, Supabase, PostgreSQL, Cloudflare Workers  
-**Design:** Figma
+## What I’ve shipped
+
+- **[Tredo](https://tredo-ten.vercel.app)** · A web product I built and shipped end to end.
+
+**My stack:** Flutter / Dart · Next.js / TypeScript · Python / FastAPI · Supabase / PostgreSQL · Figma
 
 [Mononyx](https://mononyxx.com) · [Email](mailto:beskaspandiyar@proton.me) · [Telegram](https://t.me/sowaguro)
