@@ -21,5 +21,3 @@
   <a href="https://t.me/sowaguro"><img src="./assets/profile/icons/telegram.svg" alt="Telegram"></a>
   <a href="mailto:beskaspandiyar@proton.me"><img src="./assets/profile/icons/email.svg" alt="Email"></a>
 </p>
-
-<p align="center"><sub><a href="https://lottiefiles.com/free-animation/cat-typing-KARC3za3ij">Cat typing by Kelly Loh</a> · <a href="https://lottiefiles.com/page/license">Lottie Simple License</a></sub></p>
