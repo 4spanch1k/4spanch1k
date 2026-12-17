@@ -1,19 +1,6 @@
 # Aspandiyar
 
-```text
-  +----------------------------------------+
-  |                                        |
-  |    /\    /\                            |
-  |   /  \  /  \    M O N O N Y X          |
-  |  /    \/    \                          |
-  |                                        |
-  |  > Mobile apps / web / automation      |
-  |  > Almaty, Kazakhstan                  |
-  |                                        |
-  +----------------------------------------+
-```
-
-I run [Mononyx](https://mononyxx.com), a small studio building apps and automations for local businesses in Kazakhstan.
+I build mobile apps, web products, and automations in Almaty, Kazakhstan.
 
 ## What I’m building
 
@@ -26,4 +13,4 @@ I run [Mononyx](https://mononyxx.com), a small studio building apps and automati
 
 **My stack:** Flutter / Dart · Next.js / TypeScript · Python / FastAPI · Supabase / PostgreSQL · Figma
 
-[Mononyx](https://mononyxx.com) · [Email](mailto:beskaspandiyar@proton.me) · [Telegram](https://t.me/sowaguro)
+[Email](mailto:beskaspandiyar@proton.me) · [Telegram](https://t.me/sowaguro)
