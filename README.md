@@ -2,7 +2,7 @@
   <img src="./assets/profile/almaty-at-night.webp" width="900" alt="Иллюстрация ночного Алматы: огни города и горы за окном">
 </p>
 
-<h1 align="center">Aspandiyar</h1>
+<h1 align="center">Asfandiyar</h1>
 <p align="center">Almaty, Kazakhstan</p>
 
 <p align="center">
